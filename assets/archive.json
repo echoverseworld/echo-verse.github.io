@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T17:30:04",
+  "generated": "2026-11-30T17:30:14",
   "channels": {
     "frequency": {
       "name": "ECHO Frequency",
@@ -23,6 +23,76 @@
     }
   },
   "items": [
+    {
+      "channel": "frequency",
+      "volume": 63,
+      "title": "ECHO 103.4 — THE QUIET AFTER THE CITY // Synthwave, Dreamwave, Chillwave Mix",
+      "fm": "103.4",
+      "fragment": "THE QUIET AFTER THE CITY",
+      "genres": "Synthwave, Dreamwave, Chillwave",
+      "duration": "62:09",
+      "published": "2026-11-30",
+      "youtube_id": "3V0mkJZhqn0",
+      "thumb": "assets/archive/wave_063.jpg",
+      "art": "assets/fragments/wave_063.jpg",
+      "page": "sig/frequency-063.html"
+    },
+    {
+      "channel": "drift",
+      "volume": 63,
+      "title": "ECHO 101.6 — CYLINDER CHANT // Drift Phonk, Night Drive Mix",
+      "fm": "101.6",
+      "fragment": "CYLINDER CHANT",
+      "genres": "Drift Phonk, Night Drive",
+      "duration": "63:35",
+      "published": "2026-11-30",
+      "youtube_id": "HfzR-tTBOM0",
+      "thumb": "assets/archive/drift_063.jpg",
+      "art": "assets/fragments/drift_063.jpg",
+      "page": "sig/drift-063.html"
+    },
+    {
+      "channel": "pulse",
+      "volume": 52,
+      "title": "ECHO 95.2 — SEA SALT SLUMBER // Deep House, Melodic House, Organic House Mix",
+      "fm": "95.2",
+      "fragment": "SEA SALT SLUMBER",
+      "genres": "Deep House, Melodic House, Organic House",
+      "duration": "65:05",
+      "published": "2026-11-30",
+      "youtube_id": "yEs4mDb-yyc",
+      "thumb": "assets/archive/pulse_052.jpg",
+      "art": "assets/fragments/pulse_052.jpg",
+      "page": "sig/pulse-052.html"
+    },
+    {
+      "channel": "vigil",
+      "volume": 50,
+      "title": "ECHO 91.5 — THE PERMANENT NIGHT // Hypnotic Techno, Deep Techno, Dark Techno Mix",
+      "fm": "91.5",
+      "fragment": "THE PERMANENT NIGHT",
+      "genres": "Hypnotic Techno, Deep Techno, Dark Techno",
+      "duration": "65:35",
+      "published": "2026-11-30",
+      "youtube_id": "2qZhPZO0Xxc",
+      "thumb": "assets/archive/vigil_050.jpg",
+      "art": "assets/fragments/vigil_050.jpg",
+      "page": "sig/vigil-050.html"
+    },
+    {
+      "channel": "aurora",
+      "volume": 19,
+      "title": "ECHO 92.0 — LIGHT ON THE UPPER BAND // Ethereal Trance, Melodic Trance, Progressive Trance Mix",
+      "fm": "92.0",
+      "fragment": "LIGHT ON THE UPPER BAND",
+      "genres": "Ethereal Trance, Melodic Trance, Progressive Trance",
+      "duration": "64:49",
+      "published": "2026-11-30",
+      "youtube_id": "ESnyVFlsL_g",
+      "thumb": "assets/archive/aurora_019.jpg",
+      "art": "assets/fragments/aurora_019.jpg",
+      "page": "sig/aurora-019.html"
+    },
     {
       "channel": "frequency",
       "volume": 62,
