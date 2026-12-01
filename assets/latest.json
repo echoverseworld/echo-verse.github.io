@@ -1,7 +1,11 @@
 {
-  "frequency": "HX0rs-xXFjY",
-  "frequency_title": "ECHO 105.8 — MIDNIGHT VELOCITY // Darksynth, Cyberpunk, Outrun Mix",
+  "frequency": "3V0mkJZhqn0",
+  "frequency_title": "ECHO 103.4 — THE QUIET AFTER THE CITY // Synthwave, Dreamwave, Chillwave Mix",
   "recent_frequency": [
+    {
+      "id": "3V0mkJZhqn0",
+      "title": "ECHO 103.4 — THE QUIET AFTER THE CITY // Synthwave, Dreamwave, Chillwave Mix"
+    },
     {
       "id": "HX0rs-xXFjY",
       "title": "ECHO 105.8 — MIDNIGHT VELOCITY // Darksynth, Cyberpunk, Outrun Mix"
@@ -13,15 +17,15 @@
     {
       "id": "8Nh7neTRuK8",
       "title": "ECHO 105.6 — STARFIELD SERENITY // Retrowave, Synthwave, Cyberpunk Mix"
-    },
-    {
-      "id": "6EKbCrR0yBA",
-      "title": "ECHO 97.3 — FADING TELEMETRY // Synthwave x Guitar Mix"
     }
   ],
-  "drift": "sI1tcz8rZuA",
-  "drift_title": "ECHO 98.3 — POWERSLIDE PARABLE // Aggressive Phonk, Gym Phonk Mix",
+  "drift": "HfzR-tTBOM0",
+  "drift_title": "ECHO 101.6 — CYLINDER CHANT // Drift Phonk, Night Drive Mix",
   "recent_drift": [
+    {
+      "id": "HfzR-tTBOM0",
+      "title": "ECHO 101.6 — CYLINDER CHANT // Drift Phonk, Night Drive Mix"
+    },
     {
       "id": "sI1tcz8rZuA",
       "title": "ECHO 98.3 — POWERSLIDE PARABLE // Aggressive Phonk, Gym Phonk Mix"
@@ -33,15 +37,15 @@
     {
       "id": "lfVwPNohxRM",
       "title": "ECHO 105.9 — HEAT HAZE HOSANNA // Phonk, Drift Phonk Mix"
-    },
-    {
-      "id": "IjRBFRHkHgo",
-      "title": "ECHO 89.6 — WHEELSPIN WORSHIP // Drift Phonk, Night Drive Mix"
     }
   ],
-  "pulse": "0D4dS9npfzk",
-  "pulse_title": "ECHO 88.2 — SIRENS OF THE SHALLOWS // Deep House, Melodic House, Organic House Mix",
+  "pulse": "yEs4mDb-yyc",
+  "pulse_title": "ECHO 95.2 — SEA SALT SLUMBER // Deep House, Melodic House, Organic House Mix",
   "recent_pulse": [
+    {
+      "id": "yEs4mDb-yyc",
+      "title": "ECHO 95.2 — SEA SALT SLUMBER // Deep House, Melodic House, Organic House Mix"
+    },
     {
       "id": "0D4dS9npfzk",
       "title": "ECHO 88.2 — SIRENS OF THE SHALLOWS // Deep House, Melodic House, Organic House Mix"
@@ -53,15 +57,15 @@
     {
       "id": "MNIcvcSlJNM",
       "title": "ECHO 91.1 — INDIGO DEPTHS // Melodic House, Deep House, Chill House Mix"
-    },
-    {
-      "id": "xv8c0jHPQ80",
-      "title": "ECHO 95.8 — UNDERWATER SUNRISE // Deep House, Melodic House, Organic House Mix"
     }
   ],
-  "vigil": "1BBoIl7IoUU",
-  "vigil_title": "ECHO 89.8 — EMPTY CORRIDORS // Dark Techno, Dystopian Techno, Hypnotic Techno Mix",
+  "vigil": "2qZhPZO0Xxc",
+  "vigil_title": "ECHO 91.5 — THE PERMANENT NIGHT // Hypnotic Techno, Deep Techno, Dark Techno Mix",
   "recent_vigil": [
+    {
+      "id": "2qZhPZO0Xxc",
+      "title": "ECHO 91.5 — THE PERMANENT NIGHT // Hypnotic Techno, Deep Techno, Dark Techno Mix"
+    },
     {
       "id": "1BBoIl7IoUU",
       "title": "ECHO 89.8 — EMPTY CORRIDORS // Dark Techno, Dystopian Techno, Hypnotic Techno Mix"
@@ -73,15 +77,15 @@
     {
       "id": "50FD2rHF6mA",
       "title": "ECHO 105.4 — BUNKER LIGHTS // Dark Techno, Dystopian Techno, Hypnotic Techno Mix"
-    },
-    {
-      "id": "nojjOYNXZwQ",
-      "title": "ECHO 106.8 — SLOW MACHINERY // Dark Techno, Dystopian Techno, Hypnotic Techno Mix"
     }
   ],
-  "aurora": "eVCiMkLsdmM",
-  "aurora_title": "ECHO 90.8 — THE FIRST CLEAR HOUR // Ethereal Trance, Melodic Trance, Progressive Trance Mix",
+  "aurora": "ESnyVFlsL_g",
+  "aurora_title": "ECHO 92.0 — LIGHT ON THE UPPER BAND // Ethereal Trance, Melodic Trance, Progressive Trance Mix",
   "recent_aurora": [
+    {
+      "id": "ESnyVFlsL_g",
+      "title": "ECHO 92.0 — LIGHT ON THE UPPER BAND // Ethereal Trance, Melodic Trance, Progressive Trance Mix"
+    },
     {
       "id": "eVCiMkLsdmM",
       "title": "ECHO 90.8 — THE FIRST CLEAR HOUR // Ethereal Trance, Melodic Trance, Progressive Trance Mix"
@@ -93,11 +97,7 @@
     {
       "id": "fDi1jpvL2Uw",
       "title": "ECHO 101.4 — RADIANT AND UNANSWERED // Progressive Trance, Melodic Trance, Ethereal Trance Mix"
-    },
-    {
-      "id": "XfTY_jWanrk",
-      "title": "ECHO 95.9 — A HELD NOTE RISING // Melodic Trance, Progressive Trance, Ethereal Trance Mix"
     }
   ],
-  "updated": "2026-11-30T08:41:36Z"
+  "updated": "2026-12-01T02:34:01Z"
 }
