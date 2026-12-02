@@ -1,7 +1,11 @@
 {
-  "frequency": "3V0mkJZhqn0",
-  "frequency_title": "ECHO 103.4 — THE QUIET AFTER THE CITY // Synthwave, Dreamwave, Chillwave Mix",
+  "frequency": "pqEYqUahfJw",
+  "frequency_title": "ECHO 103.8 — SECONDHAND STARLIGHT // Synthwave x Guitar Mix",
   "recent_frequency": [
+    {
+      "id": "pqEYqUahfJw",
+      "title": "ECHO 103.8 — SECONDHAND STARLIGHT // Synthwave x Guitar Mix"
+    },
     {
       "id": "3V0mkJZhqn0",
       "title": "ECHO 103.4 — THE QUIET AFTER THE CITY // Synthwave, Dreamwave, Chillwave Mix"
@@ -13,10 +17,6 @@
     {
       "id": "PdjACJIN7SM",
       "title": "ECHO 89.3 — GLASS HORIZON // Synthwave x Strings Mix"
-    },
-    {
-      "id": "8Nh7neTRuK8",
-      "title": "ECHO 105.6 — STARFIELD SERENITY // Retrowave, Synthwave, Cyberpunk Mix"
     }
   ],
   "drift": "HfzR-tTBOM0",
@@ -99,5 +99,5 @@
       "title": "ECHO 101.4 — RADIANT AND UNANSWERED // Progressive Trance, Melodic Trance, Ethereal Trance Mix"
     }
   ],
-  "updated": "2026-12-01T02:34:01Z"
+  "updated": "2026-12-02T03:01:44Z"
 }
