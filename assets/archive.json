@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T17:30:03",
+  "generated": "2026-12-02T17:30:03",
   "channels": {
     "frequency": {
       "name": "ECHO Frequency",
@@ -23,6 +23,76 @@
     }
   },
   "items": [
+    {
+      "channel": "frequency",
+      "volume": 64,
+      "title": "ECHO 107.9 — GLOWING IN DECAY // Synthwave, Dreamwave, Chillwave Mix",
+      "fm": "107.9",
+      "fragment": "GLOWING IN DECAY",
+      "genres": "Synthwave, Dreamwave, Chillwave",
+      "duration": "63:17",
+      "published": "2026-12-02",
+      "youtube_id": "AZNxC5l1r_U",
+      "thumb": "assets/archive/wave_064.jpg",
+      "art": "assets/fragments/wave_064.jpg",
+      "page": "sig/frequency-064.html"
+    },
+    {
+      "channel": "drift",
+      "volume": 64,
+      "title": "ECHO 92.9 — ASPHALT ALTAR // Phonk, Drift Phonk Mix",
+      "fm": "92.9",
+      "fragment": "ASPHALT ALTAR",
+      "genres": "Phonk, Drift Phonk",
+      "duration": "63:35",
+      "published": "2026-12-02",
+      "youtube_id": "Heimb6qp3Dg",
+      "thumb": "assets/archive/drift_064.jpg",
+      "art": "assets/fragments/drift_064.jpg",
+      "page": "sig/drift-064.html"
+    },
+    {
+      "channel": "pulse",
+      "volume": 53,
+      "title": "ECHO 87.9 — WILLOW AND WATER // Melodic House, Organic House, Chill House Mix",
+      "fm": "87.9",
+      "fragment": "WILLOW AND WATER",
+      "genres": "Melodic House, Organic House, Chill House",
+      "duration": "65:23",
+      "published": "2026-12-02",
+      "youtube_id": "MZOMI5TwBmU",
+      "thumb": "assets/archive/pulse_053.jpg",
+      "art": "assets/fragments/pulse_053.jpg",
+      "page": "sig/pulse-053.html"
+    },
+    {
+      "channel": "vigil",
+      "volume": 51,
+      "title": "ECHO 92.7 — THE DIAL UNTURNED // Hypnotic Techno, Deep Techno, Dark Techno Mix",
+      "fm": "92.7",
+      "fragment": "THE DIAL UNTURNED",
+      "genres": "Hypnotic Techno, Deep Techno, Dark Techno",
+      "duration": "62:40",
+      "published": "2026-12-02",
+      "youtube_id": "NKkgbyTS2D4",
+      "thumb": "assets/archive/vigil_051.jpg",
+      "art": "assets/fragments/vigil_051.jpg",
+      "page": "sig/vigil-051.html"
+    },
+    {
+      "channel": "aurora",
+      "volume": 20,
+      "title": "ECHO 102.1 — SOMEONE ON THE OTHER END // Melodic Trance, Progressive Trance, Ethereal Trance Mix",
+      "fm": "102.1",
+      "fragment": "SOMEONE ON THE OTHER END",
+      "genres": "Melodic Trance, Progressive Trance, Ethereal Trance",
+      "duration": "62:56",
+      "published": "2026-12-02",
+      "youtube_id": "A2_e1K4hHmI",
+      "thumb": "assets/archive/aurora_020.jpg",
+      "art": "assets/fragments/aurora_020.jpg",
+      "page": "sig/aurora-020.html"
+    },
     {
       "channel": "frequency",
       "volume": 71,
