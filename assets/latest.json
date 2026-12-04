@@ -1,7 +1,11 @@
 {
-  "frequency": "AZNxC5l1r_U",
-  "frequency_title": "ECHO 107.9 — GLOWING IN DECAY // Synthwave, Dreamwave, Chillwave Mix",
+  "frequency": "qIgms_h_qFU",
+  "frequency_title": "ECHO 95.7 — AFTER THE LAST TRANSMISSION // Synthwave, Dreamwave, Chillwave Mix",
   "recent_frequency": [
+    {
+      "id": "qIgms_h_qFU",
+      "title": "ECHO 95.7 — AFTER THE LAST TRANSMISSION // Synthwave, Dreamwave, Chillwave Mix"
+    },
     {
       "id": "AZNxC5l1r_U",
       "title": "ECHO 107.9 — GLOWING IN DECAY // Synthwave, Dreamwave, Chillwave Mix"
@@ -13,15 +17,15 @@
     {
       "id": "3V0mkJZhqn0",
       "title": "ECHO 103.4 — THE QUIET AFTER THE CITY // Synthwave, Dreamwave, Chillwave Mix"
-    },
-    {
-      "id": "HX0rs-xXFjY",
-      "title": "ECHO 105.8 — MIDNIGHT VELOCITY // Darksynth, Cyberpunk, Outrun Mix"
     }
   ],
-  "drift": "Heimb6qp3Dg",
-  "drift_title": "ECHO 92.9 — ASPHALT ALTAR // Phonk, Drift Phonk Mix",
+  "drift": "s9Kkb9PFa5E",
+  "drift_title": "ECHO 103.0 — BOOST LEAK BLASPHEMY // Phonk, Drift Phonk Mix",
   "recent_drift": [
+    {
+      "id": "s9Kkb9PFa5E",
+      "title": "ECHO 103.0 — BOOST LEAK BLASPHEMY // Phonk, Drift Phonk Mix"
+    },
     {
       "id": "Heimb6qp3Dg",
       "title": "ECHO 92.9 — ASPHALT ALTAR // Phonk, Drift Phonk Mix"
@@ -33,15 +37,15 @@
     {
       "id": "sI1tcz8rZuA",
       "title": "ECHO 98.3 — POWERSLIDE PARABLE // Aggressive Phonk, Gym Phonk Mix"
-    },
-    {
-      "id": "SMftsI6dFF0",
-      "title": "ECHO 107.8 — KNOCK SENSOR KARMA // Aggressive Phonk, Gym Phonk Mix"
     }
   ],
-  "pulse": "MZOMI5TwBmU",
-  "pulse_title": "ECHO 87.9 — WILLOW AND WATER // Melodic House, Organic House, Chill House Mix",
+  "pulse": "qbyXGX7qAMc",
+  "pulse_title": "ECHO 91.0 — HALF LIGHT HARMONY // Melodic House, Organic House, Chill House Mix",
   "recent_pulse": [
+    {
+      "id": "qbyXGX7qAMc",
+      "title": "ECHO 91.0 — HALF LIGHT HARMONY // Melodic House, Organic House, Chill House Mix"
+    },
     {
       "id": "MZOMI5TwBmU",
       "title": "ECHO 87.9 — WILLOW AND WATER // Melodic House, Organic House, Chill House Mix"
@@ -53,15 +57,15 @@
     {
       "id": "0D4dS9npfzk",
       "title": "ECHO 88.2 — SIRENS OF THE SHALLOWS // Deep House, Melodic House, Organic House Mix"
-    },
-    {
-      "id": "5qBZUDwk1gg",
-      "title": "ECHO 88.8 — DAWN PULSE // Deep House, Melodic House, Organic House Mix"
     }
   ],
-  "vigil": "NKkgbyTS2D4",
-  "vigil_title": "ECHO 92.7 — THE DIAL UNTURNED // Hypnotic Techno, Deep Techno, Dark Techno Mix",
+  "vigil": "EzXUdgm-aQw",
+  "vigil_title": "ECHO 101.3 — MAINTENANCE LOOP // Dark Techno, Dub Techno, Hypnotic Techno Mix",
   "recent_vigil": [
+    {
+      "id": "EzXUdgm-aQw",
+      "title": "ECHO 101.3 — MAINTENANCE LOOP // Dark Techno, Dub Techno, Hypnotic Techno Mix"
+    },
     {
       "id": "NKkgbyTS2D4",
       "title": "ECHO 92.7 — THE DIAL UNTURNED // Hypnotic Techno, Deep Techno, Dark Techno Mix"
@@ -73,15 +77,15 @@
     {
       "id": "1BBoIl7IoUU",
       "title": "ECHO 89.8 — EMPTY CORRIDORS // Dark Techno, Dystopian Techno, Hypnotic Techno Mix"
-    },
-    {
-      "id": "3cOv6fYYzv8",
-      "title": "ECHO 104.8 — CRYOGENIC VAULT // Dark Techno, Dub Techno, Hypnotic Techno Mix"
     }
   ],
-  "aurora": "A2_e1K4hHmI",
-  "aurora_title": "ECHO 102.1 — SOMEONE ON THE OTHER END // Melodic Trance, Progressive Trance, Ethereal Trance Mix",
+  "aurora": "fM3ji5Hu0Hw",
+  "aurora_title": "ECHO 88.8 — IF SOMEONE ANSWERED // Progressive Trance, Melodic Trance, Ethereal Trance Mix",
   "recent_aurora": [
+    {
+      "id": "fM3ji5Hu0Hw",
+      "title": "ECHO 88.8 — IF SOMEONE ANSWERED // Progressive Trance, Melodic Trance, Ethereal Trance Mix"
+    },
     {
       "id": "A2_e1K4hHmI",
       "title": "ECHO 102.1 — SOMEONE ON THE OTHER END // Melodic Trance, Progressive Trance, Ethereal Trance Mix"
@@ -93,11 +97,7 @@
     {
       "id": "eVCiMkLsdmM",
       "title": "ECHO 90.8 — THE FIRST CLEAR HOUR // Ethereal Trance, Melodic Trance, Progressive Trance Mix"
-    },
-    {
-      "id": "uMIa8IEIRys",
-      "title": "ECHO 97.5 — THE SKY IT BUILT // Ethereal Trance, Melodic Trance, Progressive Trance Mix"
     }
   ],
-  "updated": "2026-12-04T08:01:37Z"
+  "updated": "2026-12-04T20:59:04Z"
 }
