@@ -1,7 +1,11 @@
 {
-  "frequency": "_Izl8Jphtf4",
-  "frequency_title": "ECHO 96.3 — THE SIGNAL STILL DREAMS // Darksynth, Cyberpunk, Outrun Mix",
+  "frequency": "g2yGU7TebV8",
+  "frequency_title": "ECHO 99.2 — AFTERGLOW DECAY // Synthwave, Dreamwave, Chillwave Mix",
   "recent_frequency": [
+    {
+      "id": "g2yGU7TebV8",
+      "title": "ECHO 99.2 — AFTERGLOW DECAY // Synthwave, Dreamwave, Chillwave Mix"
+    },
     {
       "id": "_Izl8Jphtf4",
       "title": "ECHO 96.3 — THE SIGNAL STILL DREAMS // Darksynth, Cyberpunk, Outrun Mix"
@@ -13,15 +17,15 @@
     {
       "id": "AZNxC5l1r_U",
       "title": "ECHO 107.9 — GLOWING IN DECAY // Synthwave, Dreamwave, Chillwave Mix"
-    },
-    {
-      "id": "pqEYqUahfJw",
-      "title": "ECHO 103.8 — SECONDHAND STARLIGHT // Synthwave x Guitar Mix"
     }
   ],
-  "drift": "-8JOt9W_bjY",
-  "drift_title": "ECHO 94.5 — HIGHWAY HEX // Drift Phonk, Night Drive Mix",
+  "drift": "n1DN5mEf0Zg",
+  "drift_title": "ECHO 91.0 — FULL LOCK FERVOR // Phonk, Drift Phonk Mix",
   "recent_drift": [
+    {
+      "id": "n1DN5mEf0Zg",
+      "title": "ECHO 91.0 — FULL LOCK FERVOR // Phonk, Drift Phonk Mix"
+    },
     {
       "id": "-8JOt9W_bjY",
       "title": "ECHO 94.5 — HIGHWAY HEX // Drift Phonk, Night Drive Mix"
@@ -33,15 +37,15 @@
     {
       "id": "Heimb6qp3Dg",
       "title": "ECHO 92.9 — ASPHALT ALTAR // Phonk, Drift Phonk Mix"
-    },
-    {
-      "id": "HfzR-tTBOM0",
-      "title": "ECHO 101.6 — CYLINDER CHANT // Drift Phonk, Night Drive Mix"
     }
   ],
-  "pulse": "gBZLbOAYu6M",
-  "pulse_title": "ECHO 94.6 — TWILIGHT TERRACES // Melodic House, Deep House, Chill House Mix",
+  "pulse": "l559krmGjv0",
+  "pulse_title": "ECHO 87.7 — LUNAR LAGOON // Deep House, Melodic House, Organic House Mix",
   "recent_pulse": [
+    {
+      "id": "l559krmGjv0",
+      "title": "ECHO 87.7 — LUNAR LAGOON // Deep House, Melodic House, Organic House Mix"
+    },
     {
       "id": "gBZLbOAYu6M",
       "title": "ECHO 94.6 — TWILIGHT TERRACES // Melodic House, Deep House, Chill House Mix"
@@ -53,15 +57,15 @@
     {
       "id": "MZOMI5TwBmU",
       "title": "ECHO 87.9 — WILLOW AND WATER // Melodic House, Organic House, Chill House Mix"
-    },
-    {
-      "id": "yEs4mDb-yyc",
-      "title": "ECHO 95.2 — SEA SALT SLUMBER // Deep House, Melodic House, Organic House Mix"
     }
   ],
-  "vigil": "kdic8mz2UGU",
-  "vigil_title": "ECHO 100.2 — BROKEN SYMMETRY // Hypnotic Techno, Deep Techno, Dark Techno Mix",
+  "vigil": "etTmvnLPIrg",
+  "vigil_title": "ECHO 95.4 — VOLTAGE IN THE SNOW // Dark Techno, Dystopian Techno, Hypnotic Techno Mix",
   "recent_vigil": [
+    {
+      "id": "etTmvnLPIrg",
+      "title": "ECHO 95.4 — VOLTAGE IN THE SNOW // Dark Techno, Dystopian Techno, Hypnotic Techno Mix"
+    },
     {
       "id": "kdic8mz2UGU",
       "title": "ECHO 100.2 — BROKEN SYMMETRY // Hypnotic Techno, Deep Techno, Dark Techno Mix"
@@ -73,15 +77,15 @@
     {
       "id": "NKkgbyTS2D4",
       "title": "ECHO 92.7 — THE DIAL UNTURNED // Hypnotic Techno, Deep Techno, Dark Techno Mix"
-    },
-    {
-      "id": "2qZhPZO0Xxc",
-      "title": "ECHO 91.5 — THE PERMANENT NIGHT // Hypnotic Techno, Deep Techno, Dark Techno Mix"
     }
   ],
-  "aurora": "YqrKFMG5EoM",
-  "aurora_title": "ECHO 97.1 — ONLY LIGHT // Melodic Trance, Progressive Trance, Ethereal Trance Mix",
+  "aurora": "iLWWn6vReH0",
+  "aurora_title": "ECHO 98.5 — THE DAY IT MIGHT BEGIN // Ethereal Trance, Melodic Trance, Progressive Trance Mix",
   "recent_aurora": [
+    {
+      "id": "iLWWn6vReH0",
+      "title": "ECHO 98.5 — THE DAY IT MIGHT BEGIN // Ethereal Trance, Melodic Trance, Progressive Trance Mix"
+    },
     {
       "id": "YqrKFMG5EoM",
       "title": "ECHO 97.1 — ONLY LIGHT // Melodic Trance, Progressive Trance, Ethereal Trance Mix"
@@ -93,11 +97,7 @@
     {
       "id": "A2_e1K4hHmI",
       "title": "ECHO 102.1 — SOMEONE ON THE OTHER END // Melodic Trance, Progressive Trance, Ethereal Trance Mix"
-    },
-    {
-      "id": "ESnyVFlsL_g",
-      "title": "ECHO 92.0 — LIGHT ON THE UPPER BAND // Ethereal Trance, Melodic Trance, Progressive Trance Mix"
     }
   ],
-  "updated": "2026-12-09T11:40:43Z"
+  "updated": "2026-12-10T03:20:05Z"
 }
