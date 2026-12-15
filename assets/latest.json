@@ -1,7 +1,11 @@
 {
-  "frequency": "bHfOtg-eyVk",
-  "frequency_title": "ECHO 100.1 — WE WERE ELECTRIC // Synthwave, Dreamwave, Chillwave Mix",
+  "frequency": "Xip8t31HN7Q",
+  "frequency_title": "ECHO 98.3 — THE HEART IS A RECEIVER // Darksynth, Cyberpunk, Outrun Mix",
   "recent_frequency": [
+    {
+      "id": "Xip8t31HN7Q",
+      "title": "ECHO 98.3 — THE HEART IS A RECEIVER // Darksynth, Cyberpunk, Outrun Mix"
+    },
     {
       "id": "bHfOtg-eyVk",
       "title": "ECHO 100.1 — WE WERE ELECTRIC // Synthwave, Dreamwave, Chillwave Mix"
@@ -13,15 +17,15 @@
     {
       "id": "_Izl8Jphtf4",
       "title": "ECHO 96.3 — THE SIGNAL STILL DREAMS // Darksynth, Cyberpunk, Outrun Mix"
-    },
-    {
-      "id": "qIgms_h_qFU",
-      "title": "ECHO 95.7 — AFTER THE LAST TRANSMISSION // Synthwave, Dreamwave, Chillwave Mix"
     }
   ],
-  "drift": "I3SACqL48Rg",
-  "drift_title": "ECHO 99.8 — PISTON PILGRIMAGE // Aggressive Phonk, Gym Phonk Mix",
+  "drift": "oF_UJsUKdJE",
+  "drift_title": "ECHO 89.0 — TACHOMETER TABERNACLE // Drift Phonk, Night Drive Mix",
   "recent_drift": [
+    {
+      "id": "oF_UJsUKdJE",
+      "title": "ECHO 89.0 — TACHOMETER TABERNACLE // Drift Phonk, Night Drive Mix"
+    },
     {
       "id": "I3SACqL48Rg",
       "title": "ECHO 99.8 — PISTON PILGRIMAGE // Aggressive Phonk, Gym Phonk Mix"
@@ -33,15 +37,15 @@
     {
       "id": "-8JOt9W_bjY",
       "title": "ECHO 94.5 — HIGHWAY HEX // Drift Phonk, Night Drive Mix"
-    },
-    {
-      "id": "s9Kkb9PFa5E",
-      "title": "ECHO 103.0 — BOOST LEAK BLASPHEMY // Phonk, Drift Phonk Mix"
     }
   ],
-  "pulse": "SX6XIIPlpYI",
-  "pulse_title": "ECHO 97.5 — TIMBER AND TIDE // Melodic House, Organic House, Chill House Mix",
+  "pulse": "44pQq4cjtKY",
+  "pulse_title": "ECHO 89.9 — FIREFLY HOURS // Organic House, Chill House, Deep House Mix",
   "recent_pulse": [
+    {
+      "id": "44pQq4cjtKY",
+      "title": "ECHO 89.9 — FIREFLY HOURS // Organic House, Chill House, Deep House Mix"
+    },
     {
       "id": "SX6XIIPlpYI",
       "title": "ECHO 97.5 — TIMBER AND TIDE // Melodic House, Organic House, Chill House Mix"
@@ -53,15 +57,15 @@
     {
       "id": "gBZLbOAYu6M",
       "title": "ECHO 94.6 — TWILIGHT TERRACES // Melodic House, Deep House, Chill House Mix"
-    },
-    {
-      "id": "qbyXGX7qAMc",
-      "title": "ECHO 91.0 — HALF LIGHT HARMONY // Melodic House, Organic House, Chill House Mix"
     }
   ],
-  "vigil": "VlNd6W0ygxw",
-  "vigil_title": "ECHO 93.1 — THE EMPTY OBSERVATORY // Dark Techno, Dub Techno, Hypnotic Techno Mix",
+  "vigil": "jzyANifbGrQ",
+  "vigil_title": "ECHO 90.1 — LIGHTS IN AN EMPTY HALL // Dub Techno, Deep Techno, Dark Techno Mix",
   "recent_vigil": [
+    {
+      "id": "jzyANifbGrQ",
+      "title": "ECHO 90.1 — LIGHTS IN AN EMPTY HALL // Dub Techno, Deep Techno, Dark Techno Mix"
+    },
     {
       "id": "VlNd6W0ygxw",
       "title": "ECHO 93.1 — THE EMPTY OBSERVATORY // Dark Techno, Dub Techno, Hypnotic Techno Mix"
@@ -73,15 +77,15 @@
     {
       "id": "kdic8mz2UGU",
       "title": "ECHO 100.2 — BROKEN SYMMETRY // Hypnotic Techno, Deep Techno, Dark Techno Mix"
-    },
-    {
-      "id": "EzXUdgm-aQw",
-      "title": "ECHO 101.3 — MAINTENANCE LOOP // Dark Techno, Dub Techno, Hypnotic Techno Mix"
     }
   ],
-  "aurora": "uVJW5BBB1u0",
-  "aurora_title": "ECHO 97.0 — MAYBE NOT ALONE // Ethereal Trance, Melodic Trance, Progressive Trance Mix",
+  "aurora": "R-gQ7vSVqe8",
+  "aurora_title": "ECHO 93.6 — ALMOST AN ANSWER // Progressive Trance, Melodic Trance, Ethereal Trance Mix",
   "recent_aurora": [
+    {
+      "id": "R-gQ7vSVqe8",
+      "title": "ECHO 93.6 — ALMOST AN ANSWER // Progressive Trance, Melodic Trance, Ethereal Trance Mix"
+    },
     {
       "id": "uVJW5BBB1u0",
       "title": "ECHO 97.0 — MAYBE NOT ALONE // Ethereal Trance, Melodic Trance, Progressive Trance Mix"
@@ -93,11 +97,7 @@
     {
       "id": "YqrKFMG5EoM",
       "title": "ECHO 97.1 — ONLY LIGHT // Melodic Trance, Progressive Trance, Ethereal Trance Mix"
-    },
-    {
-      "id": "fM3ji5Hu0Hw",
-      "title": "ECHO 88.8 — IF SOMEONE ANSWERED // Progressive Trance, Melodic Trance, Ethereal Trance Mix"
     }
   ],
-  "updated": "2026-12-14T14:30:02Z"
+  "updated": "2026-12-15T14:09:07Z"
 }
