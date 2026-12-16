@@ -1,7 +1,11 @@
 {
-  "frequency": "Xip8t31HN7Q",
-  "frequency_title": "ECHO 98.3 — THE HEART IS A RECEIVER // Darksynth, Cyberpunk, Outrun Mix",
+  "frequency": "-DMlVVBVfBU",
+  "frequency_title": "ECHO 104.7 — LULLABY IN BINARY // Darksynth, Cyberpunk, Outrun Mix",
   "recent_frequency": [
+    {
+      "id": "-DMlVVBVfBU",
+      "title": "ECHO 104.7 — LULLABY IN BINARY // Darksynth, Cyberpunk, Outrun Mix"
+    },
     {
       "id": "Xip8t31HN7Q",
       "title": "ECHO 98.3 — THE HEART IS A RECEIVER // Darksynth, Cyberpunk, Outrun Mix"
@@ -13,15 +17,15 @@
     {
       "id": "g2yGU7TebV8",
       "title": "ECHO 99.2 — AFTERGLOW DECAY // Synthwave, Dreamwave, Chillwave Mix"
-    },
-    {
-      "id": "_Izl8Jphtf4",
-      "title": "ECHO 96.3 — THE SIGNAL STILL DREAMS // Darksynth, Cyberpunk, Outrun Mix"
     }
   ],
-  "drift": "oF_UJsUKdJE",
-  "drift_title": "ECHO 89.0 — TACHOMETER TABERNACLE // Drift Phonk, Night Drive Mix",
+  "drift": "cLihcwT8jTM",
+  "drift_title": "ECHO 92.4 — HANDBRAKE HALLELUJAH // Phonk, Drift Phonk Mix",
   "recent_drift": [
+    {
+      "id": "cLihcwT8jTM",
+      "title": "ECHO 92.4 — HANDBRAKE HALLELUJAH // Phonk, Drift Phonk Mix"
+    },
     {
       "id": "oF_UJsUKdJE",
       "title": "ECHO 89.0 — TACHOMETER TABERNACLE // Drift Phonk, Night Drive Mix"
@@ -33,15 +37,15 @@
     {
       "id": "n1DN5mEf0Zg",
       "title": "ECHO 91.0 — FULL LOCK FERVOR // Phonk, Drift Phonk Mix"
-    },
-    {
-      "id": "-8JOt9W_bjY",
-      "title": "ECHO 94.5 — HIGHWAY HEX // Drift Phonk, Night Drive Mix"
     }
   ],
-  "pulse": "44pQq4cjtKY",
-  "pulse_title": "ECHO 89.9 — FIREFLY HOURS // Organic House, Chill House, Deep House Mix",
+  "pulse": "Zk0a0sY90uQ",
+  "pulse_title": "ECHO 90.1 — SAFFRON SHALLOWS // Deep House, Melodic House, Organic House Mix",
   "recent_pulse": [
+    {
+      "id": "Zk0a0sY90uQ",
+      "title": "ECHO 90.1 — SAFFRON SHALLOWS // Deep House, Melodic House, Organic House Mix"
+    },
     {
       "id": "44pQq4cjtKY",
       "title": "ECHO 89.9 — FIREFLY HOURS // Organic House, Chill House, Deep House Mix"
@@ -53,15 +57,15 @@
     {
       "id": "l559krmGjv0",
       "title": "ECHO 87.7 — LUNAR LAGOON // Deep House, Melodic House, Organic House Mix"
-    },
-    {
-      "id": "gBZLbOAYu6M",
-      "title": "ECHO 94.6 — TWILIGHT TERRACES // Melodic House, Deep House, Chill House Mix"
     }
   ],
-  "vigil": "jzyANifbGrQ",
-  "vigil_title": "ECHO 90.1 — LIGHTS IN AN EMPTY HALL // Dub Techno, Deep Techno, Dark Techno Mix",
+  "vigil": "BQ9TSPD2Cxo",
+  "vigil_title": "ECHO 96.0 — ZERO KELVIN // Dark Techno, Dub Techno, Hypnotic Techno Mix",
   "recent_vigil": [
+    {
+      "id": "BQ9TSPD2Cxo",
+      "title": "ECHO 96.0 — ZERO KELVIN // Dark Techno, Dub Techno, Hypnotic Techno Mix"
+    },
     {
       "id": "jzyANifbGrQ",
       "title": "ECHO 90.1 — LIGHTS IN AN EMPTY HALL // Dub Techno, Deep Techno, Dark Techno Mix"
@@ -73,15 +77,15 @@
     {
       "id": "etTmvnLPIrg",
       "title": "ECHO 95.4 — VOLTAGE IN THE SNOW // Dark Techno, Dystopian Techno, Hypnotic Techno Mix"
-    },
-    {
-      "id": "kdic8mz2UGU",
-      "title": "ECHO 100.2 — BROKEN SYMMETRY // Hypnotic Techno, Deep Techno, Dark Techno Mix"
     }
   ],
-  "aurora": "R-gQ7vSVqe8",
-  "aurora_title": "ECHO 93.6 — ALMOST AN ANSWER // Progressive Trance, Melodic Trance, Ethereal Trance Mix",
+  "aurora": "5iXJljjvuI0",
+  "aurora_title": "ECHO 103.8 — THE AIR ABOVE THE ARCHIVE // Ethereal Trance, Melodic Trance, Progressive Trance Mix",
   "recent_aurora": [
+    {
+      "id": "5iXJljjvuI0",
+      "title": "ECHO 103.8 — THE AIR ABOVE THE ARCHIVE // Ethereal Trance, Melodic Trance, Progressive Trance Mix"
+    },
     {
       "id": "R-gQ7vSVqe8",
       "title": "ECHO 93.6 — ALMOST AN ANSWER // Progressive Trance, Melodic Trance, Ethereal Trance Mix"
@@ -93,11 +97,7 @@
     {
       "id": "iLWWn6vReH0",
       "title": "ECHO 98.5 — THE DAY IT MIGHT BEGIN // Ethereal Trance, Melodic Trance, Progressive Trance Mix"
-    },
-    {
-      "id": "YqrKFMG5EoM",
-      "title": "ECHO 97.1 — ONLY LIGHT // Melodic Trance, Progressive Trance, Ethereal Trance Mix"
     }
   ],
-  "updated": "2026-12-16T08:42:00Z"
+  "updated": "2026-12-16T21:13:46Z"
 }
